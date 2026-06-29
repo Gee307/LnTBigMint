@@ -1,0 +1,9 @@
+country,commodity,spot_usd_t,assessed_usd_t,forecast_6m_usd_t,forecast_12m_usd_t,forecast_12m_local,expected_change_12m_pct,ieema_index_now,ieema_index_12m,signal,backtest_mape_pct,backtest_dir_acc_pct
+India,steel,657.17,658.35,676.9,696.7,58450.34,6.02,147.44,145.55,neutral,7.21,50.0
+Japan,steel,635.4,655.26,617.68,607.74,91533.54,-4.35,143.41,138.72,mild bearish,6.38,37.5
+UAE,steel,584.27,585.12,581.08,579.32,2127.55,-0.85,141.84,139.11,mild bullish,6.49,25.0
+Saudi Arabia,steel,587.74,593.09,575.5,565.81,2121.79,-3.73,143.24,140.2,neutral,2.33,50.0
+India,copper,9598.98,9579.26,9451.0,9375.98,786607.22,-2.32,153.12,150.6,mild bullish,3.55,62.5
+Japan,copper,9573.98,9554.26,9429.08,9357.06,1409294.88,-2.27,152.36,149.93,mild bullish,3.62,62.5
+UAE,copper,9588.98,9569.26,9443.76,9371.42,34416.54,-2.27,149.8,147.32,mild bullish,3.6,62.5
+Saudi Arabia,copper,9593.98,9574.26,9448.78,9376.47,35161.76,-2.27,149.76,147.29,mild bullish,3.59,62.5

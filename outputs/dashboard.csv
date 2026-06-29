@@ -1,0 +1,9 @@
+country,commodity,spot_usd_t,chg_mom_pct,momentum_3m_pct,yoy_pct,ma_3m,ma_6m,ma_12m,ma_signal,volatility_ann_pct,rsi_6m,dist_from_ma12_pct,drawdown_from_high_pct,raw_material_index,energy_brent,pmi,freight_bdi,dxy,fx_usd_local,composite_signal,inventory_kt,inventory_trend_pct
+India,steel,657.17,-3.93,-1.78,3.36,663.09,646.71,630.64,bullish,14.21,70.1,4.21,-3.93,134.46,70.29,51.2,1331.0,99.2,83.896,neutral,,
+Japan,steel,635.4,-3.58,-11.65,-12.02,663.86,673.54,674.18,bearish,12.24,49.4,-5.75,-11.65,134.46,70.29,51.2,1331.0,99.2,150.613,mild bearish,,
+UAE,steel,584.27,0.13,-2.93,-4.0,588.53,598.47,579.3,bullish,13.34,48.8,0.86,-5.53,134.46,70.29,51.2,1331.0,99.2,3.6725,mild bullish,,
+Saudi Arabia,steel,587.74,-1.14,-3.31,-8.54,594.18,601.62,602.93,bearish,8.61,0.0,-2.52,-5.67,134.46,70.29,51.2,1331.0,99.2,3.75,neutral,,
+India,copper,9598.98,3.86,-3.5,13.65,9500.36,9664.75,9492.59,bullish,13.93,50.5,1.12,-3.5,70.29,70.29,51.2,1331.0,99.2,83.896,mild bullish,247.0,-10.7
+Japan,copper,9573.98,3.87,-3.51,13.69,9475.36,9639.75,9467.59,bullish,13.97,50.5,1.12,-3.51,70.29,70.29,51.2,1331.0,99.2,150.613,mild bullish,247.0,-10.7
+UAE,copper,9588.98,3.87,-3.5,13.67,9490.36,9654.75,9482.59,bullish,13.94,50.5,1.12,-3.5,70.29,70.29,51.2,1331.0,99.2,3.6725,mild bullish,247.0,-10.7
+Saudi Arabia,copper,9593.98,3.86,-3.5,13.66,9495.36,9659.75,9487.59,bullish,13.93,50.5,1.12,-3.5,70.29,70.29,51.2,1331.0,99.2,3.75,mild bullish,247.0,-10.7

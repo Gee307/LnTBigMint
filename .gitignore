@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Bulky / binary artifacts regenerated deterministically by `python run_model.py`
+outputs/history.csv
+outputs/ieema_index.csv
+outputs/indicators.csv
+outputs/charts/
