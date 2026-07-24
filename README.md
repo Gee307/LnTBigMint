@@ -1,5 +1,35 @@
 # Steel & Copper — Price Variation & Forecast Model (PVFM)
 
+## The problem this solves
+
+Steel and copper prices swing 20–40% in a single year. If you buy, sell, or
+sign long-term contracts tied to either metal, that volatility shows up as
+real money in a few painful ways:
+
+- **Escalation disputes.** Contracts with a price-variation clause (IEEMA or
+  otherwise) settle on formulas nobody re-derives until there's a disagreement
+  — and by then it's a negotiation, not a calculation.
+- **Budgets built on guesswork.** Procurement and finance teams lock in
+  forecasts 6–12 months out with no more rigor than "prices have been going
+  up, so assume +X%."
+- **No early warning.** By the time a price move is obvious in the headline
+  number, the window to hedge, pre-buy, or renegotiate has usually closed.
+- **Black-box tools.** The forecasting tools that do exist are either
+  expensive terminal subscriptions or opaque models you can't audit line by
+  line when a supplier or customer challenges a number.
+
+This project exists so that anyone exposed to steel or copper price risk —
+procurement, contracts, treasury, trading desks — can generate a **defensible,
+reproducible forecast and escalation number in one command**, see exactly how
+it was derived, and know how accurate it has actually been historically.
+
+You don't need to care about IEEMA or BigMint methodology to use it: run the
+model, get a 6–12 month price outlook with confidence bands, a plain-English
+signal ("prices likely rising / range-bound / falling"), and — if you do have
+an escalation clause to settle — the exact contract math behind it.
+
+---
+
 A **simple-but-good** price-variation and forecasting model for **steel** and
 **copper** across **India, Japan, UAE and Saudi Arabia**, built on a
 **BigMint-style price-assessment pipeline** and an **IEEMA price-variation
